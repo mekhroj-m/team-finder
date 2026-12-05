@@ -1,0 +1,42 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: red;
+    padding: 2rem;
+}
+
+input {
+    margin: 10px;
+    width: 250px;
+    height: 35px;
+    color: black;
+    padding: 10px;
+}
+
+h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+button {
+    width: 30px;
+    height: 30px;
+    border-radius: 12px;
+    border: none;
+    background-color: hsl(51, 100%, 45%);
+}
+
+#display {
+    white-space: pre-line;
+}
